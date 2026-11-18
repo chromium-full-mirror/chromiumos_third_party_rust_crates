@@ -1,0 +1,9 @@
+# Mirrors crate installed by dev-rust/grpcio-compiler
+
+[package]
+name = "grpcio-compiler-deps"
+version = "0.13.0"
+edition = "2018"
+
+[dependencies]
+grpcio-compiler = "=0.13.0"

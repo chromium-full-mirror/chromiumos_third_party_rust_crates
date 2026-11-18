@@ -1,0 +1,16 @@
+# Mirrors src/platform2/vm_tools/vhost_user_starter/Cargo.toml
+
+[package]
+name = "vhost_user_starter-deps"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "*"
+dbus = "0.9.7"
+dbus-crossroads = "0.5.0"
+libc = "0.2.153"
+log = "0.4"
+nix = { version = "0.28", features = ["fs", "signal"] }
+protobuf = "3.2.0"
+tempfile = "3"

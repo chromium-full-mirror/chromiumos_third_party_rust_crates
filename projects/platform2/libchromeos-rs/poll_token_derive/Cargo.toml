@@ -1,0 +1,11 @@
+# Mirrors src/platform2/libchromeos-rs/poll_token_derive/Cargo.toml
+
+[package]
+name = "poll_token_derive-deps"
+version = "0.1.1"
+edition = "2021"
+
+[dependencies]
+proc-macro2 = "^1"
+quote = "^1"
+syn = "^1"

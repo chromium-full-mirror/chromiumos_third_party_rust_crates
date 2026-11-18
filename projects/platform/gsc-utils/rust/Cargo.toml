@@ -1,0 +1,9 @@
+# Mirrors src/platform/gsc-utils/rust/**/Cargo.toml
+
+[package]
+name = "gsc-utils-rust-deps"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+zerocopy = { version = "0.7", features = ["derive"] }

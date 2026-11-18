@@ -1,0 +1,9 @@
+# Mirrors src/third_party/tlsdate/Cargo.toml
+
+[package]
+name = "tlsdate_dbus-deps"
+version = "0.24.52"
+edition = "2018"
+
+[dependencies]
+dbus = "0.9"

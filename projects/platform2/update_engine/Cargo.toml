@@ -1,0 +1,9 @@
+# Mirrors src/platform2/update_engine/Cargo.toml
+
+[package]
+name = "update_engine_dbus-deps"
+version = "0.0.1"
+edition = "2021"
+
+[dependencies]
+dbus = "0.9"

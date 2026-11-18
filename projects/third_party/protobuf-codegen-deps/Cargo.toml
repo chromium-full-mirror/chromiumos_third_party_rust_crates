@@ -1,0 +1,9 @@
+# Mirrors crate installed by dev-rust/protobuf-codegen
+
+[package]
+name = "protobuf-codegen-deps"
+version = "2.28.0"
+edition = "2018"
+
+[dependencies]
+protobuf-codegen = "=2.28.0"

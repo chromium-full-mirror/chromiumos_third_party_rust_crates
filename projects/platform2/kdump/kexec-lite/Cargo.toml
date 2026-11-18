@@ -1,0 +1,10 @@
+# Mirrors src/platform2/kdump/kexec-lite/Cargo.toml
+
+[package]
+name = "kexec-lite-deps"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "3.2.23", features = ["cargo"] }
+libc = "0.2.139"
