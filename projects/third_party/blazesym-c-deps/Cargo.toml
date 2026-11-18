@@ -3,7 +3,7 @@
 [package]
 edition = "2018"
 name = "blazesym-c"
-version = "0.1.0-rc.0"
+version = "0.1.0-rc.2"
 
 [dependencies]
-blazesym-c = "0.1.0-rc.0"
+blazesym-c = "=0.1.0-rc.2"

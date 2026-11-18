@@ -7,7 +7,11 @@ authors = ["The ChromiumOS Authors"]
 edition = "2021"
 
 [dependencies]
+anyhow = "1.0.69"
+libc = "0.2"
 log = "0.4"
-protobuf = "3.2"
-vsock = "0.5"
 nix = { version = "0.28.0", features = ["poll"] }
+once_cell = "1.7"
+protobuf = "3.2"
+tempfile = "3.4.0"
+vsock = "0.5"

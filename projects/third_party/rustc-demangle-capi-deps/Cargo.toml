@@ -7,4 +7,4 @@ authors = ["The ChromiumOS Authors"]
 edition = "2018"
 
 [dependencies]
-rustc-demangle-capi = "0.1"
+rustc-demangle-capi = "=0.1.0"

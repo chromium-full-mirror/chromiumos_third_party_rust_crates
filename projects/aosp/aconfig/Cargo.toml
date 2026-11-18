@@ -30,7 +30,7 @@ cxx = "1.0"
 # aflags
 regex = "1.10.3"
 nix = { version = "0.28.0", features = ["user"] }
-clap = {version = "4.5.2" }
+clap = { version = "4.5.2", features = ["derive"] }
 
 #[build-dependencies]
 # aconfig_storage_file

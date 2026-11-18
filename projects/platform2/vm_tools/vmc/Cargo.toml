@@ -8,7 +8,7 @@ build = "build.rs"
 edition = "2018"
 
 [dependencies]
-dbus = "0.8"
+dbus = { version = "0.9.7", features = ["stdfd"] }
 getopts = "0.2"
 libc = "0.2.44"
 protobuf = "3.2"

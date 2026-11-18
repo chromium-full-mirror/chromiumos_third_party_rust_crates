@@ -7,4 +7,4 @@ authors = ["The ChromiumOS Authors"]
 edition = "2018"
 
 [dependencies]
-dbus-codegen = "0.10"
+dbus-codegen = "=0.10.0"

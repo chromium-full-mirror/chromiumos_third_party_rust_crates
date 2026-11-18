@@ -6,4 +6,11 @@ name = "bindgen-cli-deps"
 version = "0.63.0"
 
 [dependencies]
-bindgen-cli = "0.63.0"
+# Since bindgen-cli has no library target, list it for `cargo vendor` and
+# mirror its dependencies/features so `cargo metadata` marks them live.
+bindgen-cli = "=0.63.0"
+bindgen = { version = "=0.63.0", features = ["logging", "runtime", "which-rustfmt"] }
+clap = "3"
+env_logger = "0.9.0"
+log = "0.4"
+shlex = "1"

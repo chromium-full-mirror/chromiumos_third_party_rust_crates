@@ -18,3 +18,6 @@ log = "0.4"
 rusb = "0.9.4"
 syslog = "6.0"
 tokio = { version = "1", features = ["rt", "rt-multi-thread", "net", "sync", "io-util", "macros", "signal"] }
+
+[dev-dependencies]
+testing_logger = "0.1"

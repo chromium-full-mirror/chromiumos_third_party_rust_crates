@@ -19,13 +19,14 @@ printf-compat = { version = "0.3", default-features = false }
 sbat = { version = "0.5.0", features = ["alloc"] }
 sha2 = { version = "0.10.6", default-features = false }
 thiserror = { version = "2.0.0", default-features = false }
-uefi = { version = "0.34", default-features = false, features = ["alloc"] }
-uguid = "2.0"
+uefi = { version = "0.34.0", default-features = false, features = ["alloc", "global_allocator", "panic_handler"] }
+uefi-raw = "0.10.0"
+uguid = "2.0.0"
+zerocopy = { version = "0.7.32", features = ["derive"] }
 
 [dev-dependencies]
 mockall = "0.12.1"
 object = { version = "0.31.1", default-features = false, features = ["write_core"] }
-regex = "1.6.0"
 
 [build-dependencies]
 bindgen = "0.69.4"

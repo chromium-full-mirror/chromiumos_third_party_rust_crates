@@ -8,11 +8,12 @@ authors = ["Edward O'Callaghan <quasisec@chromium.org>",
 edition = "2018"
 
 [dependencies]
+atty = "0.2"
 built = { version = "0.5", features = ["chrono"] }
 chrono = "0.4"
-clap = { version = "2.33", default-features = false }
+clap = "4.5"
 libc = "0.2"
 log = { version = "0.4", features = ["std"] }
 rand = "0.6.4"
+regex = "1.6"
 serde_json = "1"
-sys-info = "0.9"
