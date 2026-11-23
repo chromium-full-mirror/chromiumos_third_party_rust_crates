@@ -1,3 +1,5 @@
+# Mirrors src/platform2/mini_udisks/Cargo.toml
+
 [package]
 name = "mini_udisks"
 version = "1.0.0"

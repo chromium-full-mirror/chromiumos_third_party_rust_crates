@@ -1,3 +1,5 @@
+# Mirrors src/third_party/adhd/**/Cargo.toml
+
 [package]
 name = "adhd-deps"
 version = "0.1.0"

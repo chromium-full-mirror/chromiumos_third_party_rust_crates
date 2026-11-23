@@ -1,3 +1,5 @@
+# Mirrors src/platform2/arc/setup/rust/Cargo.toml
+
 [package]
 name = "arc-setup-rs"
 version = "0.1.0"

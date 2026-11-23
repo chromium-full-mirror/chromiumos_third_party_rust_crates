@@ -1,3 +1,5 @@
+# Mirrors crate installed by dev-util/cxxbridge-cmd
+
 [package]
 name = "cxxbridge-cmd-deps"
 version = "0.1.0"

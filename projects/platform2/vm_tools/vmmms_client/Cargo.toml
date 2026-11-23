@@ -1,3 +1,5 @@
+# Mirrors src/platform2/vm_tools/vmmms_client/Cargo.toml
+
 [package]
 name = "vmmms_client"
 version = "0.1.0"

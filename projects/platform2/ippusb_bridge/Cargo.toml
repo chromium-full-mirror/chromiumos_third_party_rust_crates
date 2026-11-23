@@ -1,3 +1,5 @@
+# Mirrors src/platform2/ippusb_bridge/Cargo.toml
+
 [package]
 name = "ippusb_bridge"
 version = "0.4.0"

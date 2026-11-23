@@ -1,3 +1,5 @@
+# Mirrors src/platform/crosvm/**/Cargo.toml
+
 [package]
 name = "crosvm"
 version = "0.1.0"

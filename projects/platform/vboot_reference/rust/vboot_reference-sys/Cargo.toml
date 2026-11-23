@@ -1,3 +1,5 @@
+# Mirrors src/platform/vboot_reference/rust/vboot_reference-sys/Cargo.toml
+
 [package]
 name = "vboot_reference-sys"
 version = "1.0.0"

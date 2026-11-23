@@ -1,3 +1,5 @@
+# Mirrors src/platform2/chromeos-dbus-bindings/Cargo.toml
+
 [package]
 name = "chromeos-dbus-bindings"
 version = "0.25.52"

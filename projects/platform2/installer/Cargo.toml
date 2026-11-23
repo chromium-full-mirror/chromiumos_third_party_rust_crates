@@ -1,3 +1,5 @@
+# Mirrors src/platform2/installer/**/Cargo.toml
+
 [package]
 name = "chromeos-installer"
 version = "0.1.0"

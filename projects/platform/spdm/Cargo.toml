@@ -1,3 +1,5 @@
+# Mirrors src/platform/spdm/**/Cargo.toml
+
 [package]
 name = "spdm-core"
 version = "0.1.0"

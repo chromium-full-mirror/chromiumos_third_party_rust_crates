@@ -1,3 +1,5 @@
+# Mirrors crate installed by dev-util/pdl-compiler
+
 [package]
 edition = "2021"
 name = "pdl-compiler-deps"

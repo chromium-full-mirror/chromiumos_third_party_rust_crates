@@ -1,3 +1,7 @@
+# Mirrors Cargo.toml downloaded by sys-block/thin-provisioning-tools
+# Also reflects ebuild patches in
+# src/third_party/chromiumos-overlay/sys-block/thin-provisioning-tools/files/
+
 [package]
 name = "thinp"
 version = "1.0.13"

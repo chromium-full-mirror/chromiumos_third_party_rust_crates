@@ -1,3 +1,5 @@
+# Mirrors src/platform/factory_installer/rust/Cargo.toml
+
 [package]
 name = "factory_installer"
 version = "0.1.0"

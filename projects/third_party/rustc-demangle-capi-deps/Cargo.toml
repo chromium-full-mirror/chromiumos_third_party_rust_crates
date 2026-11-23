@@ -1,3 +1,5 @@
+# Mirrors crate installed by dev-rust/rustc-demangle-capi
+
 [package]
 name = "rustc-demangle-capi-deps"
 version = "0.1.0"

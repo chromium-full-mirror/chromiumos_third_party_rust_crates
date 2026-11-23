@@ -1,3 +1,5 @@
+# Mirrors src/platform/tast-tests/helpers/local/Cargo.toml
+
 [package]
 name = "crash_rust_panic"
 version = "0.1.0"

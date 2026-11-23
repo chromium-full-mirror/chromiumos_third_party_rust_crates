@@ -1,3 +1,8 @@
+# Mirrors src/platform/crdyboot/crdyboot/Cargo.toml
+# Mirrors src/platform/crdyboot/crdyshim/Cargo.toml
+# Mirrors src/platform/crdyboot/libcrdy/Cargo.toml
+# Mirrors src/platform/crdyboot/vboot/Cargo.toml
+
 [package]
 name = "crdyboot"
 version = "1.0.0"

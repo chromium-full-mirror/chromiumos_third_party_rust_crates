@@ -1,3 +1,5 @@
+# Mirrors src/platform2/libchromeos-rs/Cargo.toml
+
 [package]
 name = "libchromeos"
 version = "0.1.0"

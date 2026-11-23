@@ -1,3 +1,5 @@
+# Mirrors src/platform2/hwsec-utils/Cargo.toml
+
 [package]
 name = "hwsec-utils"
 version = "0.1.0"

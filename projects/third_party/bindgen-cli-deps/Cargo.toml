@@ -1,3 +1,5 @@
+# Mirrors crate installed by dev-rust/bindgen
+
 [package]
 edition = "2018"
 name = "bindgen-cli-deps"

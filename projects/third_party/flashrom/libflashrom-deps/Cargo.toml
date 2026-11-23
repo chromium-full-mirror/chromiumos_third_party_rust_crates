@@ -1,3 +1,5 @@
+# Mirrors src/third_party/flashrom/bindings/rust/libflashrom/Cargo.toml
+
 [package]
 name = "libflashrom-deps"
 version = "0.1.0"

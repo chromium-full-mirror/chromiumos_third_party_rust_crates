@@ -1,3 +1,5 @@
+# Mirrors src/platform/minijail/rust/minijail/Cargo.toml
+
 [package]
 name = "minijail"
 version = "0.2.3"

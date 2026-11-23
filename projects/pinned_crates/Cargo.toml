@@ -1,3 +1,5 @@
+# Synthetic: holds crate versions required by local patches in patches/
+
 # Non-empty packages that we need in our depgraph for strange reasons documented
 # inline.
 

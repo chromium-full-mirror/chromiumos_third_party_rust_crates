@@ -1,3 +1,5 @@
+# Mirrors src/platform2/system_api/Cargo.toml
+
 [package]
 name = "system_api"
 version = "0.24.53"

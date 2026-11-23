@@ -1,3 +1,5 @@
+# Mirrors src/aosp/build/tools/aconfig/**/Cargo.toml
+
 [package]
 name = "aconfig"
 version = "0.1.0"

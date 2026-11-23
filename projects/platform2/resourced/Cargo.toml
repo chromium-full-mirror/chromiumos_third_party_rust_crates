@@ -1,3 +1,5 @@
+# Mirrors src/platform2/resourced/**/Cargo.toml
+
 [package]
 name = "resourced"
 version = "0.1.0"

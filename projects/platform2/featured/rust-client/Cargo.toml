@@ -1,3 +1,5 @@
+# Mirrors src/platform2/featured/rust-client/Cargo.toml
+
 [package]
 name = "featured"
 version = "0.1.0"

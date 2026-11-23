@@ -1,3 +1,5 @@
+# Mirrors crate installed by dev-rust/blazesym-c
+
 [package]
 edition = "2018"
 name = "blazesym-c"

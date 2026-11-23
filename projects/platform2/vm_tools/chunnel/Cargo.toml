@@ -1,3 +1,5 @@
+# Mirrors src/platform2/vm_tools/chunnel/Cargo.toml
+
 [package]
 name = "chunnel"
 version = "0.1.0"

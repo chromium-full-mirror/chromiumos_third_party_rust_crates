@@ -1,3 +1,5 @@
+# Mirrors src/platform2/flexor/xtask/Cargo.toml
+
 [package]
 name = "flexor-xtask"
 version = "0.0.0"

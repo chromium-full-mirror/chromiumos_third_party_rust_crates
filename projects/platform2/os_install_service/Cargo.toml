@@ -1,3 +1,5 @@
+# Mirrors src/platform2/os_install_service/Cargo.toml
+
 [package]
 name = "os_install_service"
 version = "1.0.0"

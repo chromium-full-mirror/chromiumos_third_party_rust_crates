@@ -1,4 +1,6 @@
-# Matches media-gfx/deqp-runner
+# Mirrors Cargo.toml downloaded by media-gfx/deqp-runner
+# Also reflects ebuild patches in
+# src/third_party/chromiumos-overlay/media-gfx/deqp-runner/files/
 
 [package]
 name = "deqp-runner-deps"

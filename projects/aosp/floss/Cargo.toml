@@ -1,3 +1,7 @@
+# Mirrors src/aosp/packages/modules/Bluetooth/local/floss/rust/**/Cargo.toml
+# Also reflects ebuild patches in
+# src/third_party/chromiumos-overlay/net-wireless/floss/files/patches/
+
 [package]
 name = "floss"
 version = "0.0.1"
