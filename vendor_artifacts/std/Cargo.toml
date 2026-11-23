@@ -15,34 +15,31 @@ alsa-sys = "0.2.1"
 anyhow = "1.0.103"
 argh = "0.1.12"
 arrayvec = "0.7.4"
-ash = { "version" = "0.38.0+1.3.281", features = ['libloading'] }
+ash = { "version" = "0.37.3+1.3.251", features = ['libloading'] }
 assert_matches = "1.5.0"
 async-task = "4.4.0"
 async-trait = "0.1.73"
 atty = "0.2.14"
 # Used by floss-0.0.1
-# Used by jsonschema-0.15.2
-# Used by libsirenia-0.1.0
-# Used by shadercached-0.2.0
-# Used by tonic-0.8.1
 base64-0-13-1 = { package = "base64", "version" = "0.13.1", features = [] }
 base64 = { "version" = "0.22.1", features = ['alloc'] }
 bincode = "1.3.3"
-# Used by adhd-deps-0.1.0
-# Used by crosvm-0.1.0
-# Used by featured-0.1.0
-# Used by lego-controller-0.1.0
+# Used by grpcio-sys-0.13.0+1.56.2-patched
 # Used by libflashrom-sys-deps-0.1.0
-# Used by minijail-sys-0.0.13
+bindgen-0-59-2 = { package = "bindgen", "version" = "0.59.2", features = ['env_logger', 'log', 'which'] }
+# Used by adhd-deps-0.1.0
+# Used by bindgen-cli-deps-0.63.0
+# Used by crosvm-0.1.0
 # Used by uhidrs-sys-1.0.2
 bindgen-0-63-0 = { package = "bindgen", "version" = "0.63.0", features = ['log', 'which'] }
+# Used by metrics_rs-deps-0.1.0
 # Used by vboot_reference-sys-1.0.0
 bindgen-0-64-0 = { package = "bindgen", "version" = "0.64.0", features = ['log', 'which'] }
-# Used by bindgen-deps-0.69.4
 # Used by crdyboot-1.0.0
+# Used by featured-0.1.0
+# Used by floss-0.0.1
 bindgen-0-69-4 = { package = "bindgen", "version" = "0.69.4", features = [] }
 bindgen = "0.72.1"
-# Used by axum-0.5.17
 # Used by bindgen-0.59.2
 # Used by bindgen-0.63.0
 # Used by bindgen-0.64.0
@@ -51,10 +48,8 @@ bindgen = "0.72.1"
 # Used by cloudabi-0.0.3
 # Used by core-graphics-types-0.1.2
 # Used by cros-libva-0.0.4
-# Used by croscomp-0.1.0
 # Used by crosh-0.24.52
 # Used by fatfs-0.3.6
-# Used by flexbuffers-2.0.0
 # Used by inotify-0.9.6
 # Used by io-uring-0.5.13
 # Used by nix-0.23.1
@@ -69,9 +64,7 @@ bindgen = "0.72.1"
 # Used by rustyline-10.0.0
 # Used by security-framework-2.10.0
 # Used by system-configuration-0.5.1
-# Used by tower-http-0.3.4
 # Used by uart_16550-0.2.18
-# Used by wayland-server-0.29.0
 # Used by x86_64-0.14.10
 bitflags-1-3-2 = { package = "bitflags", "version" = "1.3.2" }
 bitflags = { "version" = "2.13.2", features = ['serde', 'serde_core', 'std'] }
@@ -84,7 +77,6 @@ byteorder = { "version" = "1.4.3", features = ['i128'] }
 bytes = "1.11.1"
 # Used by arc-setup-rs-0.1.0
 # Used by crosvm-0.1.0
-# Used by hbm-minigbm-deps-0.1.3
 cbindgen-0-24-5 = { package = "cbindgen", "version" = "0.24.5", features = [] }
 cbindgen = "0.27.0"
 cc = { "version" = "1.2.39", features = ['parallel'] }
@@ -95,29 +87,27 @@ ciborium = "0.2.2"
 # Used by bindgen-0.59.2
 # Used by clap_conf-0.1.5
 # Used by dbus-codegen-0.10.0
-# Used by flashrom_tester-deps-1.6.0
+# Used by floss-0.0.1
 # Used by structopt-0.3.26
 # Used by svd2rust-0.20.0
 clap-2-34-0 = { package = "clap", "version" = "2.34.0", features = ['ansi_term', 'atty', 'strsim'] }
+# Used by bindgen-cli-deps-0.63.0
 # Used by cbindgen-0.24.5
 # Used by factory_installer-0.1.0
-# Used by lego-controller-0.1.0
-clap-3-2-23 = { package = "clap", "version" = "3.2.23", features = ['atty', 'clap_derive', 'derive', 'once_cell', 'strsim', 'termcolor'] }
-clap = { "version" = "4.5.4", features = ['derive'] }
-# Used by cxxbridge-cmd-deps-0.1.0
-# Used by pdl-compiler-0.2.2
-# Used by pdl-compiler-deps-0.1.1
-codespan-reporting-0-11-1 = { package = "codespan-reporting", "version" = "0.11.1" }
+# Used by kexec-lite-deps-0.1.0
+# Used by private_packages-0.0.1
+clap-3-2-23 = { package = "clap", "version" = "3.2.23", features = ['atty', 'cargo', 'clap_derive', 'derive', 'once_cell', 'strsim', 'termcolor'] }
+clap = { "version" = "4.5.4", features = ['derive', 'string'] }
+codespan-reporting = "0.13.1"
 com_logger = "0.1.1"
 command-fds = "0.3.0"
 configparser = { "version" = "3.1.0", features = ['indexmap'] }
+console = "0.15.7"
 crc32c = "0.6.8"
 crc32fast = "1.3.2"
-# Used by crosvm-0.1.0
-cros-codecs-0-0-4 = { package = "cros-codecs", "version" = "0.0.4", features = ['libva'] }
+cros-codecs = { "version" = "0.0.4", features = ['libva'] }
 crossbeam-channel = { "version" = "0.5.8", features = ['crossbeam-utils'] }
 crossbeam-utils = "0.8.22"
-ctor = "0.1.26"
 ctrlc = "3.4.0"
 cxx = { "version" = "1.0.194", features = ['alloc', 'c++17'] }
 cxx-build = "1.0.194"
@@ -125,8 +115,6 @@ dasp_frame = "0.11.0"
 dasp_interpolate = "0.11.0"
 dasp_sample = "0.11.0"
 data-encoding = { "version" = "2.6.0", features = ['alloc'] }
-# Used by vmc-0.1.0
-dbus-0-8-4 = { package = "dbus", "version" = "0.8.4" }
 dbus = { "version" = "0.9.7", features = ['futures', 'futures-channel', 'futures-util', 'stdfd'] }
 dbus-codegen = "0.10.0"
 # Used by floss-0.0.1
@@ -137,8 +125,6 @@ dbus-tree = "0.9.2"
 deqp-runner = "0.18.0"
 document-features = "0.2.7"
 downcast-rs = "1.2.0"
-drm = "0.12.0"
-drm-fourcc = "2.2.0"
 either = "1.9.0"
 enumn = "0.1.14"
 env_filter = "1.0.1"
@@ -146,35 +132,27 @@ env_filter = "1.0.1"
 env_logger-0-8-4 = { package = "env_logger", "version" = "0.8.4", features = [] }
 # Used by adhd-deps-0.1.0
 # Used by bindgen-0.59.2
-# Used by cros-codecs-0.0.5
-# Used by hbm-deps-0.1.3
-# Used by lego-controller-0.1.0
-# Used by reaper-0.1.0
-# Used by sturgeon-0.1.0
+# Used by bindgen-cli-deps-0.63.0
+# Used by private_packages-0.0.1
 # Used by svd2rust-0.20.0
 env_logger-0-9-3 = { package = "env_logger", "version" = "0.9.3", features = [] }
 env_logger = { "version" = "0.11.9", features = ['color'] }
 euclid = "0.22.9"
 exitcode = "1.1.2"
-ext2 = "0.1.1"
 ext4-view = "0.9.1"
 fatfs = "0.3.6"
 fixedbitset = "0.4.2"
 flate2 = { "version" = "1.0.27", features = ['any_impl', 'miniz_oxide'] }
-flexbuffers = "2.0.0"
 float-cmp = { "version" = "0.9.0", features = ['num-traits'] }
 fnv = "1.0.7"
 fs-err = "3.0.0"
 futures = { "version" = "0.3.28", features = ['alloc', 'futures-executor'] }
 futures-executor = { "version" = "0.3.28", features = ['num_cpus', 'thread-pool'] }
 futures-util = { "version" = "0.3.31", features = ['alloc', 'channel', 'futures-channel', 'futures-io', 'futures-macro', 'futures-sink', 'io', 'memchr', 'sink', 'slab'] }
-gag = "1.0.0"
-gbm = { "version" = "0.15.0", "default-features" = false, features = ['drm', 'drm-support'] }
 gdbstub = { "version" = "0.7.0", features = ['alloc'] }
 gdbstub_arch = "0.3.0"
 getopts = "0.2.21"
 # Used by adhd-deps-0.1.0
-# Used by ahash-0.7.8
 # Used by ahash-0.8.11
 # Used by rand_core-0.6.4
 # Used by redox_users-0.4.0
@@ -184,29 +162,27 @@ glob = "0.3.1"
 gpt_disk_io = { "version" = "0.16.2", features = ['alloc', 'std'] }
 gpt_disk_types = { "version" = "0.16.1", features = ['bytemuck', 'std'] }
 gptman = { "version" = "1.1.4", "default-features" = false }
-grpcio = { "version" = "0.13.0", features = ['_secure', 'openssl', 'protobuf'] }
+grpcio = { "version" = "0.13.0", features = ['_secure', 'openssl', 'protobuf', 'protobufv3', 'protobufv3-codec'] }
 grpcio-compiler = { "version" = "0.13.0", features = ['protobuf'] }
 grpcio-sys = { "version" = "0.13.0+1.56.2-patched", features = ['_secure', 'boringssl', 'boringssl-src', 'openssl'] }
-# Used by cbindgen-0.24.5
-# Used by cbindgen-0.27.0
-# Used by clap_derive-3.2.18
-# Used by pdl-compiler-0.2.2
-# Used by pdl-compiler-deps-0.1.1
-# Used by prost-build-0.11.1
-# Used by vulkano-0.31.1
-# Used by vulkano-0.33.0
-heck-0-4-1 = { package = "heck", "version" = "0.4.1" }
 hex = { "version" = "0.4.3", features = ['alloc'] }
 hmac-sha256 = "0.1.7"
 hound = "3.5.0"
 httparse = "1.8.0"
 humantime = "2.1.0"
+# Used by factory_installer-0.1.0
+hyper-0-14-27 = { package = "hyper", "version" = "0.14.27", features = ['client', 'full', 'h2', 'http1', 'http2', 'runtime', 'server', 'socket2', 'stream', 'tcp'] }
 hyper = { "version" = "1.5.2", features = ['client', 'http1', 'http2', 'server'] }
 image = { "version" = "0.24.8", "default-features" = false }
-include_dir = { "version" = "0.6.2", features = ['glob'] }
+# Used by cbindgen-0.24.5
+# Used by clap-3.2.23
+# Used by crosvm-0.1.0
+# Used by object-0.31.1
+# Used by serde_yaml-0.8.26
+# Used by vulkano-0.31.1
+# Used by vulkano-0.33.0
+indexmap-1-9-3 = { package = "indexmap", "version" = "1.9.3", features = ['std'] }
 indexmap = "2.14.0"
-# Used by lego-controller-0.1.0
-indicatif-0-16-2 = { package = "indicatif", "version" = "0.16.2" }
 indicatif = "0.17.8"
 inotify = { "version" = "0.9.6", features = ['futures-core', 'tokio'] }
 # Used by crosvm-0.1.0
@@ -216,49 +192,32 @@ io-uring = { "version" = "0.5.13", features = ['unstable'] }
 iovec = "0.1.4"
 ippusb = "0.6.0"
 # Used by aconfig-0.1.0
-# Used by predicates-2.1.5
-# Used by prost-build-0.11.1
-# Used by prost-derive-0.11.0
+# Used by floss-0.0.1
 itertools-0-10-5 = { package = "itertools", "version" = "0.10.5", features = ['use_alloc'] }
 # Used by adhd-deps-0.1.0
 # Used by bindgen-0.69.4
 # Used by bindgen-0.70.1
 # Used by bindgen-0.72.1
 # Used by predicates-3.0.4
-# Used by reaper-0.1.0
 itertools-0-11-0 = { package = "itertools", "version" = "0.11.0", features = ['use_alloc'] }
-jobserver = "0.1.34"
-jsonschema = { "version" = "0.15.2", "default-features" = false }
-kernlog = "0.3.1"
 lazy_static = "1.5.0"
 libc = { "version" = "0.2.189", features = ['align', 'extra_traits'] }
 libfuzzer-sys = "0.4.4"
-# Used by ash-0.37.3+1.3.251
-# Used by clang-sys-1.6.1
-# Used by dlib-0.5.0
-# Used by vulkano-0.31.1
-# Used by vulkano-0.33.0
-libloading-0-7-4 = { package = "libloading", "version" = "0.7.4" }
 libslirp-sys = "4.2.1"
 libtest-mimic = "0.6.1"
-log = { "version" = "0.4.29", features = ['release_max_level_debug', 'serde', 'serde_core', 'std'] }
+link-cplusplus = { "version" = "1.0.12", features = ['libc++'] }
+log = { "version" = "0.4.29", features = ['release_max_level_debug', 'std'] }
 log-panics = { "version" = "2.1.0", features = ['backtrace', 'with-backtrace'] }
 lz4_flex = "0.11.6"
-matroska-demuxer = "0.5.0"
 memchr = { "version" = "2.7.2", features = ['alloc'] }
 # Used by aconfig-0.1.0
 memmap2-0-8-0 = { package = "memmap2", "version" = "0.8.0" }
-# Used by nix-0.23.1
-# Used by wayland-sys-0.29.0
-memoffset-0-6-5 = { package = "memoffset", "version" = "0.6.5" }
 memoffset = "0.9.1"
 merge = { "version" = "0.1.0", features = ['merge_derive', 'num-traits'] }
 # Used by pinned_crates-0.0.1
 miniz_oxide-0-4-4 = { package = "miniz_oxide", "version" = "0.4.4", features = ['no_extern_crate_alloc'] }
 # Used by crosvm-0.1.0
 mio-0-7-14 = { package = "mio", "version" = "0.7.14", features = ['os-ext', 'os-poll'] }
-# Used by shadercached-0.2.0
-mockall-0-11-4 = { package = "mockall", "version" = "0.11.4" }
 # Used by chromeos-installer-0.1.0
 # Used by crdyboot-1.0.0
 # Used by factory_installer-0.1.0
@@ -269,29 +228,31 @@ multi_log = "0.1.2"
 named-lock = "0.3.0"
 # Used by factory_installer-0.1.0
 # Used by flexor-1.0.0
+# Used by floss-0.0.1
 # Used by rustyline-9.1.2
-# Used by wayland-commons-0.29.0
-# Used by wayland-server-0.29.0
 nix-0-23-1 = { package = "nix", "version" = "0.23.1" }
+# Used by ctrlc-3.4.0
+# Used by private_packages-0.0.1
+nix-0-26-2 = { package = "nix", "version" = "0.26.2", features = ['memoffset', 'pin-utils'] }
 # Used by command-fds-0.3.0
 # Used by os_install_service-1.0.0
 # Used by userfaultfd-0.8.1
 nix-0-27-1 = { package = "nix", "version" = "0.27.1", features = ['fs', 'ioctl', 'mount', 'uio'] }
 # Used by aconfig-0.1.0
 # Used by adhd-deps-0.1.0
-# Used by chromeos-installer-0.1.0
 # Used by crosvm-0.1.0
-# Used by hbm-deps-0.1.3
 # Used by v4l2r-0.0.7
+# Used by vhost_user_starter-deps-0.1.0
 # Used by vmmms_client-0.1.0
 # Used by vsock-0.5.0
-nix-0-28-0 = { package = "nix", "version" = "0.28.0", features = ['event', 'feature', 'fs', 'ioctl', 'memoffset', 'mman', 'mount', 'poll', 'process', 'resource', 'signal', 'socket', 'uio', 'user'] }
+nix-0-28-0 = { package = "nix", "version" = "0.28.0", features = ['event', 'feature', 'fs', 'ioctl', 'memoffset', 'mman', 'poll', 'process', 'resource', 'signal', 'socket', 'uio', 'user'] }
+# Used by chromeos-installer-0.1.0
 # Used by chunnel-0.1.0
 # Used by crosh-0.24.52
 # Used by floss-0.0.1
 # Used by libchromeos-0.1.0
-# Used by sturgeon-0.1.0
-nix-0-29-0 = { package = "nix", "version" = "0.29.0", features = ['event', 'fs', 'memoffset', 'mount', 'poll', 'process', 'signal', 'socket', 'uio'] }
+# Used by private_packages-0.0.1
+nix-0-29-0 = { package = "nix", "version" = "0.29.0", features = ['event', 'feature', 'fs', 'ioctl', 'memoffset', 'mount', 'poll', 'process', 'signal', 'socket', 'time', 'uio', 'user'] }
 nix = { "version" = "0.31.3", features = ['event', 'fs', 'ioctl', 'mman', 'poll', 'process', 'signal'] }
 nom = { "version" = "7.1.1", features = ['alloc'] }
 num = { "version" = "0.2.1", features = ['num-bigint'] }
@@ -300,39 +261,27 @@ num-derive-0-3-3 = { package = "num-derive", "version" = "0.3.3" }
 num-derive = "0.4.2"
 num-traits = { "version" = "0.2.19", features = ['i128'] }
 num_cpus = "1.16.0"
-num_enum = "0.5.7"
 object = { "version" = "0.31.1", "default-features" = false, features = ['archive', 'coff', 'crc32fast', 'elf', 'hashbrown', 'indexmap', 'macho', 'pe', 'read_core', 'unaligned', 'write_core'] }
 once_cell = { "version" = "1.19.0", features = ['alloc', 'race'] }
 open-enum = "0.3.0"
 openssl = "0.10.82"
 p256 = { "version" = "0.14.0", "default-features" = false, features = ['arithmetic', 'digest', 'ecdsa', 'ecdsa-core', 'sha2', 'sha256'] }
-# Used by crosvm-0.1.0
-p9-0-2-3 = { package = "p9", "version" = "0.2.3" }
 p9 = "0.3.1"
-# Used by wayland-server-0.29.0
-parking_lot-0-11-1 = { package = "parking_lot", "version" = "0.11.1" }
 paste = "1.0.14"
 pcap-file = "1.1.1"
 pdl-compiler = "0.2.2"
 pdl-runtime = "0.2.2"
-pest = "2.7.0"
-pest_derive = "2.7.0"
 pin-utils = "0.1.0"
 pkg-config = "0.3.31"
 png = { "version" = "0.16.8", features = ['deflate'] }
-prettyplease = { "version" = "0.2.17", features = ['verbatim'] }
 printf-compat = { "version" = "0.3.1", "default-features" = false }
 proc-macro2 = { "version" = "1.0.106", features = ['span-locations'] }
 procfs = "0.15.1"
-# Used by grpcio-0.13.0
-# Used by grpcio-compiler-0.7.0
-# Used by grpcio-compiler-0.13.0
-# Used by protobuf-codegen-2.28.0
+protobuf = "3.7.2"
+# Used by protobuf-codegen-deps-2.28.0
 # Used by protoc-grpcio-3.0.0
 # Used by protoc-rust-2.28.0
-# Used by uwbd-0.0.1
-protobuf-2-28-0 = { package = "protobuf", "version" = "2.28.0" }
-protobuf = "3.7.2"
+protobuf-codegen-2-28-0 = { package = "protobuf-codegen", "version" = "2.28.0" }
 protobuf-codegen = "3.7.2"
 protobuf-parse = "3.7.2"
 protoc-grpcio = "3.0.0"
@@ -348,16 +297,19 @@ rand-0-6-5 = { package = "rand", "version" = "0.6.5", features = ['alloc', 'rand
 # Used by deqp-runner-0.18.0
 rand-0-7-3 = { package = "rand", "version" = "0.7.3", features = ['alloc', 'getrandom', 'getrandom_package', 'libc'] }
 # Used by flexor-1.0.0
+# Used by flexor-xtask-0.0.0
 # Used by floss-0.0.1
-# Used by shadercached-0.2.0
 # Used by thinp-1.0.13
-# Used by tower-0.4.13
 rand-0-8-5 = { package = "rand", "version" = "0.8.5", features = ['alloc', 'getrandom', 'libc', 'rand_chacha', 'small_rng'] }
 rand = { "version" = "0.9.4", features = ['alloc'] }
 # Used by crosvm-0.1.0
 # Used by rand-0.8.5
 # Used by rand_chacha-0.3.1
 rand_core-0-6-4 = { package = "rand_core", "version" = "0.6.4", features = ['alloc', 'getrandom', 'std'] }
+# Used by crosvm-0.1.0
+# Used by rand-0.9.4
+# Used by rand_chacha-0.9.0
+rand_core-0-9-3 = { package = "rand_core", "version" = "0.9.3", features = ['os_rng', 'std'] }
 rangemap = "1.5.1"
 rayon = "1.5.3"
 regex = { "version" = "1.12.3", features = ['perf-backtrack', 'perf-cache', 'perf-dfa', 'perf-inline', 'perf-literal', 'perf-onepass', 'unicode-age', 'unicode-bool', 'unicode-case', 'unicode-gencat', 'unicode-perl', 'unicode-script', 'unicode-segment'] }
@@ -368,30 +320,19 @@ rusb = "0.9.4"
 rustc-demangle-capi = "0.1.0"
 rustfft = "6.1.0"
 rustix = { "version" = "1.1.6", features = ['alloc', 'event', 'fs', 'libc', 'libc_errno', 'mm', 'net', 'param', 'pipe', 'use-libc', 'use-libc-auxv'] }
-rusty-fork = { "version" = "0.3.0", features = ['wait-timeout'] }
 # Used by crosh-0.24.52
-# Used by lego-controller-0.1.0
 rustyline-9-1-2 = { package = "rustyline", "version" = "9.1.2", features = ['dirs-next'] }
 rustyline = { "version" = "10.0.0", features = ['dirs-next', 'radix_trie'] }
-# Used by floss-0.0.1
-rustyline-derive-0-4-0 = { package = "rustyline-derive", "version" = "0.4.0" }
-rustyline-derive = "0.6.0"
+rustyline-derive = "0.4.0"
 rutabaga_gfx = "0.1.90-chromeos"
 safemem = "0.3.3"
 sbat = { "version" = "0.5.0", features = ['alloc'] }
-scoped-tls = "1.0.0"
 scopeguard = "1.1.0"
 scudo = "0.1.2"
 serde = { "version" = "1.0.228", features = ['alloc', 'derive', 'rc', 'serde_derive'] }
-# Used by libsirenia-0.1.0
-# Used by manatee-runtime-0.1.0
-# Used by sirenia-0.24.52
-# Used by sirenia-rpc-macros-0.1.0
-serde_bytes-0-10-5 = { package = "serde_bytes", "version" = "0.10.5", features = [] }
 serde_bytes = "0.11.19"
 serde_json = "1.0.96"
 serde_yaml = "0.8.26"
-serial_test = { "version" = "2.0.0", features = ['futures', 'log'] }
 # Used by crdyboot-1.0.0
 # Used by pest_meta-2.7.0
 sha2-0-10-6 = { package = "sha2", "version" = "0.10.6", "default-features" = false }
@@ -402,7 +343,6 @@ slab = "0.4.7"
 smallvec = { "version" = "1.13.2", features = ['const_generics', 'const_new'] }
 static_assertions = "1.1.0"
 stderrlog = { "version" = "0.5.3", features = ['chrono'] }
-structopt = "0.3.26"
 strum = { "version" = "0.28.0", features = ['derive', 'strum_macros'] }
 strum_macros = "0.28.0"
 svd2rust = "0.20.0"
@@ -411,36 +351,25 @@ svd2rust = "0.20.0"
 # Used by bindgen-0.64.0
 # Used by cbindgen-0.24.5
 # Used by clap_derive-3.2.18
-# Used by ctor-0.1.26
 # Used by derive-getters-0.1.1
 # Used by failure_derive-0.1.8
 # Used by floss-0.0.1
-# Used by include_dir_impl-0.6.2
 # Used by merge_derive-0.1.0
-# Used by mockall_derive-0.11.4
 # Used by mocktopus_macros-0.7.11
 # Used by num-derive-0.3.3
-# Used by num_enum_derive-0.5.7
 # Used by open-enum-derive-0.3.0
-# Used by p9_wire_format_derive-0.2.3
 # Used by pin-project-internal-1.0.12
-# Used by prettyplease-0.1.25
+# Used by poll_token_derive-deps-0.1.1
 # Used by proc-macro-error-1.0.4
-# Used by prost-derive-0.11.0
 # Used by remain-0.2.4
 # Used by rustyline-derive-0.4.0
-# Used by rustyline-derive-0.6.0
-# Used by sirenia-rpc-macros-0.1.0
 # Used by structopt-derive-0.4.18
 # Used by svd2rust-0.20.0
 # Used by synstructure-0.12.4
-# Used by tonic-build-0.8.2
-# Used by tracing-attributes-0.1.22
 # Used by vulkano-macros-0.33.0
 # Used by zeroize_derive-1.3.2
 syn-1-0-107 = { package = "syn", "version" = "1.0.107", features = ['extra-traits', 'full', 'quote', 'visit', 'visit-mut'] }
 # Used by argh_derive-0.1.12
-# Used by async-stream-impl-0.3.5
 # Used by async-trait-0.1.73
 # Used by bindgen-0.68.1
 # Used by bindgen-0.69.4
@@ -465,12 +394,10 @@ syn-1-0-107 = { package = "syn", "version" = "1.0.107", features = ['extra-trait
 # Used by openssl-macros-0.1.1
 # Used by p9_wire_format_derive-0.3.0
 # Used by pdl-compiler-0.2.2
-# Used by pdl-compiler-deps-0.1.1
 # Used by pest_generator-2.7.0
 # Used by prettyplease-0.2.17
 # Used by ptr_meta_derive-0.3.0
 # Used by serde_derive-1.0.228
-# Used by serial_test_derive-2.0.0
 # Used by strum_macros-0.28.0
 # Used by synstructure-0.13.1
 # Used by thiserror-impl-1.0.58
@@ -489,7 +416,6 @@ syn-1-0-107 = { package = "syn", "version" = "1.0.107", features = ['extra-trait
 syn-2-0-117 = { package = "syn", "version" = "2.0.117", features = ['extra-traits', 'fold', 'full', 'visit', 'visit-mut'] }
 sys-info = "0.9.1"
 syslog = "6.0.1"
-syslog_rfc5424 = "0.9.0"
 tar = "0.4.45"
 tempfile = "3.10.1"
 testing_logger = "0.1.1"
@@ -500,39 +426,32 @@ textwrap-0-11-0 = { package = "textwrap", "version" = "0.11.0" }
 # Used by adhd-deps-0.1.0
 # Used by clap_conf-0.1.5
 # Used by command-fds-0.3.0
-# Used by cronista-0.24.52
 # Used by cros-codecs-0.0.4
 # Used by cros-libva-0.0.4
 # Used by crosvm-0.1.0
+# Used by factory_installer-0.1.0
 # Used by featured-0.1.0
-# Used by filedescriptor-0.8.2
 # Used by floss-0.0.1
 # Used by gptman-1.1.4
-# Used by hbm-deps-0.1.3
-# Used by hiberman-0.1.0
 # Used by jni-0.21.1
 # Used by junit-report-0.4.0
 # Used by libchromeos-0.1.0
-# Used by libsirenia-0.1.0
-# Used by manatee-client-0.24.52
 # Used by mesa3d_util-0.1.75
 # Used by named-lock-0.3.0
 # Used by os_install_service-1.0.0
 # Used by pcap-file-1.1.1
 # Used by pdl-runtime-0.2.2
 # Used by pest-2.7.0
+# Used by private_packages-0.0.1
 # Used by proc-macro-crate-1.2.1
 # Used by protobuf-3.7.2
 # Used by protobuf-codegen-3.7.2
 # Used by protobuf-parse-3.7.2
 # Used by protobuf-support-3.7.2
-# Used by reaper-0.1.0
 # Used by rutabaga_gfx-0.1.90-chromeos
-# Used by sirenia-0.24.52
 # Used by svd-parser-0.12.0
 # Used by svd-rs-0.12.1
 # Used by svd2rust-0.20.0
-# Used by syslog_rfc5424-0.9.0
 # Used by thinp-1.0.13
 # Used by userfaultfd-0.8.1
 # Used by v4l2r-0.0.7
@@ -542,39 +461,30 @@ thiserror-1-0-58 = { package = "thiserror", "version" = "1.0.58" }
 thiserror = "2.0.0"
 threadpool = "1.8.1"
 tinytemplate = "1.2.1"
-tokio = { "version" = "1.54.1", features = ['bytes', 'fs', 'full', 'io-std', 'io-util', 'libc', 'macros', 'mio', 'net', 'parking_lot', 'process', 'rt', 'rt-multi-thread', 'signal', 'signal-hook-registry', 'socket2', 'sync', 'time', 'tokio-macros', 'windows-sys'] }
-tokio-macros = "2.7.2"
+tokio = { "version" = "1.54.1", features = ['bytes', 'fs', 'full', 'io-std', 'io-util', 'libc', 'macros', 'mio', 'net', 'parking_lot', 'process', 'rt', 'rt-multi-thread', 'signal', 'signal-hook-registry', 'socket2', 'sync', 'test-util', 'time', 'tokio-macros', 'windows-sys'] }
 tokio-stream = "0.1.3"
-# Used by cargo-lock-8.0.3
-# Used by cbindgen-0.24.5
-# Used by clap_conf-0.1.5
-# Used by deqp-runner-0.18.0
-# Used by proc-macro-crate-1.2.1
-# Used by reaper-0.1.0
-toml-0-5-10 = { package = "toml", "version" = "0.5.10" }
-tonic = { "version" = "0.8.1", features = ['async-trait', 'axum', 'channel', 'h2', 'hyper', 'hyper-timeout', 'prost-derive', 'prost1', 'tokio', 'tower', 'tracing-futures'] }
-tonic-build = { "version" = "0.8.2", features = ['prost-build'] }
-uefi = { "version" = "0.34.1", "default-features" = false, features = ['alloc'] }
+uefi = { "version" = "0.34.1", "default-features" = false, features = ['alloc', 'global_allocator', 'panic_handler'] }
+uefi-raw = "0.10.0"
 uguid = { "version" = "2.2.0", features = ['bytemuck', 'std'] }
 uhid-virt = "0.0.6"
 uninit = { "version" = "0.6.2", features = ['alloc'] }
 url = "2.5.9"
 userfaultfd = "0.8.1"
-uuid = { "version" = "1.8.0", features = ['rng', 'serde', 'v4'] }
+userfaultfd-sys = "0.5.0"
+uuid = { "version" = "1.8.0", features = ['rng', 'serde', 'v4', 'v8'] }
 virtio-media = "0.0.8"
 vsock = "0.5.0"
 walkdir = "2.3.2"
 which = "4.3.0"
-xml-rs = "0.8.4"
 xz2 = "0.1.7"
-# Used by libchromeos-0.1.0
 # Used by spdm-core-0.1.0
 zerocopy-0-6-6 = { package = "zerocopy", "version" = "0.6.6" }
 # Used by adhd-deps-0.1.0
 # Used by ahash-0.8.11
+# Used by crdyboot-1.0.0
 # Used by crosvm-0.1.0
-# Used by lego-controller-0.1.0
+# Used by gsc-utils-rust-deps-0.1.0
 zerocopy-0-7-32 = { package = "zerocopy", "version" = "0.7.32", features = ['derive', 'simd', 'zerocopy-derive'] }
-zerocopy = { "version" = "0.8.27", features = ['derive', 'simd', 'zerocopy-derive'] }
+zerocopy = { "version" = "0.8.27", features = ['alloc', 'derive', 'simd', 'zerocopy-derive'] }
 zeroize = { "version" = "1.8.2", features = ['zeroize_derive'] }
 zstd = "0.14.3"
