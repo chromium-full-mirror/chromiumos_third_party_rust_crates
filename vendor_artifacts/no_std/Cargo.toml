@@ -185,7 +185,7 @@ thiserror = { "version" = "2.0.0", "default-features" = false, features = [] }
 uefi = { "version" = "0.34.1", "default-features" = false, features = ['alloc'] }
 uguid = { "version" = "2.2.0", features = ['bytemuck'] }
 uninit = { "version" = "0.6.2", "default-features" = false, features = ['alloc'] }
-url = { "version" = "2.5.4", "default-features" = false, features = [] }
+url = { "version" = "2.5.9", "default-features" = false, features = [] }
 uuid = { "version" = "1.8.0", "default-features" = false, features = ['rng', 'serde', 'v4'] }
 zerocopy = { "version" = "0.8.27", features = ['derive', 'simd', 'zerocopy-derive'] }
 zeroize = { "version" = "1.8.2", features = ['zeroize_derive'] }

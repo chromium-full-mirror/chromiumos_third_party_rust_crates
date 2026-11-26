@@ -558,7 +558,7 @@ uefi = { "version" = "0.34.1", "default-features" = false, features = ['alloc'] 
 uguid = { "version" = "2.2.0", features = ['bytemuck', 'std'] }
 uhid-virt = "0.0.6"
 uninit = { "version" = "0.6.2", features = ['alloc'] }
-url = "2.5.4"
+url = "2.5.9"
 userfaultfd = "0.8.1"
 uuid = { "version" = "1.8.0", features = ['rng', 'serde', 'v4'] }
 virtio-media = "0.0.8"
