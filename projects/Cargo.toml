@@ -13,6 +13,7 @@ members = [
     "platform/crosvm",
     "platform/factory_installer/rust",
     "platform/gsc-utils/rust",
+    "platform/libchrome",
     "platform/minijail/rust/minijail",
     "platform/minijail/rust/minijail-sys",
     "platform/pdc/pdctool",

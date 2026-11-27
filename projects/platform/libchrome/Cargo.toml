@@ -1,0 +1,26 @@
+# Mirrors src/platform/libchrome/**/Cargo.toml
+
+[package]
+name = "libchrome_rust"
+version = "0.1.0"
+authors = ["The ChromiumOS Authors"]
+edition = "2024"
+
+[dependencies]
+cxx = "1.0"
+serde = "1.0"
+
+# Pinned to the exact version in libchrome's README.chromium for
+# serde_json_lenient: this is Chromium's own fork (used by base::JSONReader),
+# and libchrome doesn't run Chromium's JSONReader test suite, so we stay on the
+# version Chromium tested.
+#
+# For urgent updates (e.g. RustSec advisories), it's fine to temporarily unpin
+# or bump ahead of a libchrome uprev: in src/platform/libchrome, update
+# libchrome_tools/rust/serde_json_lenient_wrapper/Cargo.toml and temporarily
+# disable the check_serde_json_lenient_version.py call in BUILD.gn (with
+# Cq-Depend), then file a bug in component 656538 (libchrome) to restore the
+# pin and check once the uprev catches up.
+[dependencies.serde_json_lenient]
+version = "=0.2.4"
+features = ["float_roundtrip", "unbounded_depth"]
