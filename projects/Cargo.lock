@@ -6502,9 +6502,9 @@ dependencies = [
 
 [[package]]
 name = "rutabaga_gfx"
-version = "0.1.80-chromeos"
+version = "0.1.90-chromeos"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dd86a782e35802aae4822c8904ab6feab1eb0ca7841528bcc94010b2bbd53de9"
+checksum = "33b96b472603de01ed7ac9c00bfd1fe82d31f27d9f165575009651d5aead66c7"
 dependencies = [
  "cfg-if",
  "libc",
