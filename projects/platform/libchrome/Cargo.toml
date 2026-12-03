@@ -8,6 +8,7 @@ edition = "2024"
 
 [dependencies]
 cxx = "1.0"
+log = "0.4"
 serde = "1.0"
 
 # Pinned to the exact version in libchrome's README.chromium for

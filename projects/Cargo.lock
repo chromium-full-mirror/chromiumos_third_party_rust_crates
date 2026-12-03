@@ -3512,6 +3512,7 @@ name = "libchrome_rust"
 version = "0.1.0"
 dependencies = [
  "cxx",
+ "log",
  "serde",
  "serde_json_lenient",
 ]
