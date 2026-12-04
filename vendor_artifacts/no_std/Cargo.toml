@@ -113,7 +113,6 @@ intrusive-collections = "0.10.3"
 # Used by private-project-002-0.0.1
 itertools-0-10-5 = { package = "itertools", "version" = "0.10.5", "default-features" = false, features = ['use_alloc'] }
 # Used by adhd-deps-0.1.0
-# Used by bindgen-0.69.4
 # Used by bindgen-0.70.1
 # Used by bindgen-0.72.1
 # Used by predicates-3.0.4

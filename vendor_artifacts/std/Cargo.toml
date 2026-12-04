@@ -36,10 +36,6 @@ bindgen-0-63-0 = { package = "bindgen", "version" = "0.63.0", features = ['log',
 # Used by metrics_rs-deps-0.1.0
 # Used by vboot_reference-sys-1.0.0
 bindgen-0-64-0 = { package = "bindgen", "version" = "0.64.0", features = ['log', 'which'] }
-# Used by crdyboot-1.0.0
-# Used by featured-0.1.0
-# Used by floss-0.0.1
-bindgen-0-69-4 = { package = "bindgen", "version" = "0.69.4", features = [] }
 bindgen = "0.72.1"
 # Used by bindgen-0.59.2
 # Used by bindgen-0.63.0
@@ -199,7 +195,6 @@ ippusb = "0.6.0"
 # Used by private-project-002-0.0.1
 itertools-0-10-5 = { package = "itertools", "version" = "0.10.5", features = ['use_alloc'] }
 # Used by adhd-deps-0.1.0
-# Used by bindgen-0.69.4
 # Used by bindgen-0.70.1
 # Used by bindgen-0.72.1
 # Used by predicates-3.0.4
@@ -379,7 +374,6 @@ syn-1-0-107 = { package = "syn", "version" = "1.0.107", features = ['extra-trait
 # Used by argh_derive-0.1.12
 # Used by async-trait-0.1.73
 # Used by bindgen-0.68.1
-# Used by bindgen-0.69.4
 # Used by bindgen-0.70.1
 # Used by bindgen-0.72.1
 # Used by bytemuck_derive-1.5.0

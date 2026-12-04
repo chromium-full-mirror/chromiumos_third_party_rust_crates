@@ -29,4 +29,4 @@ mockall = "0.12.1"
 object = { version = "0.31.1", default-features = false, features = ["write_core"] }
 
 [build-dependencies]
-bindgen = "0.69.4"
+bindgen = "0.72.1"

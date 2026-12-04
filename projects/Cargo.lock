@@ -481,29 +481,6 @@ dependencies = [
 
 [[package]]
 name = "bindgen"
-version = "0.69.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a00dc851838a2120612785d195287475a3ac45514741da670b735818822129a0"
-dependencies = [
- "bitflags 2.13.2",
- "cexpr",
- "clang-sys",
- "itertools 0.11.0",
- "lazy_static",
- "lazycell",
- "log",
- "prettyplease",
- "proc-macro2",
- "quote 1.0.45",
- "regex",
- "rustc-hash 1.1.0",
- "shlex",
- "syn 2.0.117",
- "which",
-]
-
-[[package]]
-name = "bindgen"
 version = "0.70.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f49d8fed880d473ea71efb9bf597651e77201bdd4893efe54c9e5d65ae04ce6f"
@@ -1250,7 +1227,7 @@ dependencies = [
 name = "crdyboot"
 version = "1.0.0"
 dependencies = [
- "bindgen 0.69.4",
+ "bindgen 0.72.1",
  "ext4-view",
  "gpt_disk_io",
  "log",
@@ -2192,7 +2169,6 @@ dependencies = [
 name = "featured"
 version = "0.1.0"
 dependencies = [
- "bindgen 0.69.4",
  "dbus",
  "log",
  "once_cell",
@@ -2305,7 +2281,6 @@ name = "floss"
 version = "0.0.1"
 dependencies = [
  "base64 0.13.1",
- "bindgen 0.69.4",
  "bindgen 0.72.1",
  "bitflags 2.13.2",
  "bytes",
