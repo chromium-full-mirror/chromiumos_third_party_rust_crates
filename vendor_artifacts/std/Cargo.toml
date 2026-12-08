@@ -331,7 +331,7 @@ scopeguard = "1.1.0"
 scudo = "0.1.2"
 serde = { "version" = "1.0.228", features = ['alloc', 'derive', 'rc', 'serde_derive'] }
 serde_bytes = "0.11.19"
-serde_json = "1.0.96"
+serde_json = "1.0.157"
 serde_json_lenient = { "version" = "0.2.4", features = ['float_roundtrip', 'unbounded_depth'] }
 serde_yaml = "0.8.26"
 # Used by crdyboot-1.0.0

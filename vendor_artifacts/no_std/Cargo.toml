@@ -160,7 +160,7 @@ sbat = { "version" = "0.5.0", features = ['alloc'] }
 scopeguard = { "version" = "1.1.0", "default-features" = false, features = [] }
 serde = { "version" = "1.0.228", "default-features" = false, features = ['alloc', 'derive', 'rc', 'serde_derive'] }
 serde_bytes = { "version" = "0.11.19", "default-features" = false, features = [] }
-serde_json = { "version" = "1.0.96", "default-features" = false, features = [] }
+serde_json = { "version" = "1.0.157", "default-features" = false, features = [] }
 serde_json_lenient = { "version" = "0.2.4", "default-features" = false, features = ['float_roundtrip', 'unbounded_depth'] }
 # Used by crdyboot-1.0.0
 # Used by pest_meta-2.7.0
