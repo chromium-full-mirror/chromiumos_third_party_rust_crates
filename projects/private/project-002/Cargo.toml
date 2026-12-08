@@ -1,0 +1,51 @@
+# Mirrors go/crostc-rust-crates-internal-mappings#project-002
+
+[package]
+name = "private-project-002"
+version = "0.0.1"
+edition = "2021"
+
+[dependencies]
+base64 = "0.13.0"
+bitflags = "2.4.0"
+cfg-if = "1.0.0"
+chrono = "0.4.24"
+clap = "2.33.3"
+configparser = "3.0.0"
+cxx = "1.0"
+dbus = "0.9.2"
+dbus-crossroads = "0.4.0"
+dbus-tokio = "0.7.6"
+env_logger = "0.8.3"
+futures = "0.3.13"
+glob = "0.3.0"
+grpcio = { version = "0.13.0", default-features = false, features = ["openssl", "protobufv3-codec"] }
+hex = "0.4.3"
+inotify = "0.9"
+itertools = "0.10.5"
+libc = "0.2"
+log = "0.4.14"
+log-panics = "2.1.0"
+nix = { version = "0.29", features = ["ioctl", "process", "signal", "socket", "time", "uio"] }
+num-derive = "0.4.2"
+num-traits = "0.2"
+proc-macro2 = "1.0"
+protobuf = "3.7.2"
+quote = "1.0"
+rand = { version = "0.8.3", features = ["small_rng"] }
+rustyline = "10"
+rustyline-derive = "0.4.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+shell-words = "1.1.0"
+syn = { version = "1.0.58", features = ["default", "full"] }
+syslog = "6"
+thiserror = "1.0"
+tokio = { version = "1.0", features = ["bytes", "fs", "io-util", "libc", "macros", "mio", "net", "rt", "rt-multi-thread", "sync", "time", "tokio-macros"] }
+tokio-stream = "0.1"
+uhid-virt = "0.0.6"
+
+[build-dependencies]
+bindgen = "0.72.1"
+pkg-config = "0.3.19"
+protobuf-codegen = "3.7.2"

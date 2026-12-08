@@ -113,6 +113,28 @@ future bazel migration potentially influences what the 'ideal' setup here is.
 NOTE: If your patch changes over 30 files, please see the [Splitting
 Patches](#splitting-patches) section below.
 
+### Internal or partner packages
+
+For packages whose source repositories are internal-only or `partner_private`,
+place the minimal manifest under `projects/private/project-NNN/Cargo.toml`
+instead of mirroring internal directory paths, and record the mapping in
+go/crostc-rust-crates-internal-mappings:
+
+```toml
+# Mirrors go/crostc-rust-crates-internal-mappings#project-NNN
+
+[package]
+name = "private-project-NNN"
+version = "0.0.1"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+```
+
+Keep comments and internal crate names out of `projects/private/` manifests,
+then run `projects/populate-workspace.py` and `./vendor.py` as usual.
+
 ### What is "a minimal set of features/annotations"?
 
 `cargo vendor` will trim the vendor directory based on the _features you

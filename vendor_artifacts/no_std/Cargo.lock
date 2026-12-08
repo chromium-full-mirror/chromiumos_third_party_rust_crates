@@ -1516,7 +1516,6 @@ dependencies = [
  "bitflags 2.13.2",
  "bitreader",
  "bitvec",
- "bytemuck",
  "byteorder",
  "bytes",
  "chrono",
